@@ -148,7 +148,7 @@ Bu neden önemli: birisi tarayıcıdan JavaScript kodunu değiştirse ya da API'
 
 ## 6. Sesli komut
 
-Yapay zekâ servisi kullanmadan, telefonun kendi ses tanıma özelliğiyle (Web Speech API) ve kural tabanlı bir çözümleyiciyle çalışıyor. Böylece ücretsiz ve internet gecikmesi yok.
+Harici bir servise bağlanmadan, telefonun kendi ses tanıma özelliğiyle (Web Speech API) ve kural tabanlı bir çözümleyiciyle çalışıyor. Böylece ücretsiz ve internet gecikmesi yok.
 
 Akış:
 
